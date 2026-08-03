@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" width="520" height="520" role="img" aria-label="Ilustração de cuidados podológicos com pé e símbolos de saúde">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#E6F2EF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </radialGradient>
+    <linearGradient id="foot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8E8DE"/>
+      <stop offset="100%" stop-color="#EAC9B7"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#004D40"/>
+      <stop offset="100%" stop-color="#00382F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="520" height="520" fill="url(#bg)"/>
+
+  <!-- Círculos decorativos -->
+  <circle cx="430" cy="90" r="70" fill="#004D40" opacity="0.06"/>
+  <circle cx="70" cy="440" r="90" fill="#004D40" opacity="0.05"/>
+  <circle cx="120" cy="120" r="22" fill="#004D40" opacity="0.12"/>
+
+  <!-- Cruz de saúde -->
+  <g transform="translate(96, 96)" opacity="0.9">
+    <circle r="34" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="-8" y="-22" width="16" height="44" rx="3" fill="#004D40"/>
+    <rect x="-22" y="-8" width="44" height="16" rx="3" fill="#004D40"/>
+  </g>
+
+  <!-- Símbolo de escudo/biossegurança -->
+  <g transform="translate(430, 250)">
+    <path d="M0 -34 L26 -22 L26 6 C26 24 14 34 0 40 C-14 34 -26 24 -26 6 L-26 -22 Z"
+          fill="none" stroke="#004D40" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-12 4 L-4 12 L12 -6" fill="none" stroke="#004D40" stroke-width="3.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Base (sombra) -->
+  <ellipse cx="260" cy="430" rx="150" ry="22" fill="#004D40" opacity="0.10"/>
+
+  <!-- Pé -->
+  <g transform="translate(260, 400)">
+    <path
+      d="M-130 -60
+         C-138 -40 -142 -18 -140 8
+         C-138 34 -128 58 -110 72
+         C-96 83 -80 86 -62 84
+         C-30 80 -2 70 18 52
+         C42 32 66 16 88 10
+         C102 6 116 4 128 10
+         C144 18 152 34 148 50
+         C145 64 134 76 118 82
+         C96 90 68 92 44 96
+         C20 100 -4 106 -28 112
+         C-52 118 -74 128 -96 138
+         C-116 147 -134 154 -148 156
+         C-166 158 -180 148 -180 130
+         C-180 112 -172 94 -162 78
+         C-152 62 -142 46 -136 28
+         C-130 12 -126 -8 -128 -28
+         C-129 -42 -130 -52 -130 -60 Z"
+      fill="url(#foot)" stroke="#D9B49F" stroke-width="2"/>
+    <!-- Dedos -->
+    <g fill="#EFD3C0">
+      <ellipse cx="-128" cy="-46" rx="12" ry="15" transform="rotate(-12 -128 -46)"/>
+      <ellipse cx="-110" cy="-58" rx="12" ry="16" transform="rotate(-5 -110 -58)"/>
+      <ellipse cx="-88" cy="-60" rx="11" ry="15" transform="rotate(6 -88 -60)"/>
+      <ellipse cx="-66" cy="-52" rx="10" ry="14" transform="rotate(14 -66 -52)"/>
+    </g>
+    <!-- Unhas -->
+    <g fill="#D9B49F">
+      <ellipse cx="-128" cy="-46" rx="6" ry="8"/>
+      <ellipse cx="-110" cy="-58" rx="6" ry="8"/>
+      <ellipse cx="-88" cy="-60" rx="6" ry="8"/>
+      <ellipse cx="-66" cy="-52" rx="6" ry="8"/>
+    </g>
+    <!-- Caminho de cuidado no pé -->
+    <path d="M-40 40 C-20 30 0 20 20 28 C40 36 56 52 70 64"
+          fill="none" stroke="#004D40" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="-40" cy="40" r="6" fill="#004D40"/>
+  </g>
+
+  <!-- Selo de aprovação -->
+  <g transform="translate(388, 388)">
+    <circle r="52" fill="url(#badge)"/>
+    <circle r="46" fill="none" stroke="#8FD3C4" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <text x="0" y="4" text-anchor="middle" font-family="Montserrat, Arial, sans-serif"
+          font-size="11" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">CUIDADO</text>
+    <text x="0" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif"
+          font-size="11" font-weight="700" fill="#8FD3C4" letter-spacing="0.5">PODOLÓGICO</text>
+  </g>
+</svg>
